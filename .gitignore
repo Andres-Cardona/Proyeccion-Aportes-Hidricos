@@ -1,0 +1,22 @@
+# Entornos virtuales y caches de Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Datos crudos XM (caché local; se pueden regenerar con main.py)
+data/raw_xm/*
+!data/raw_xm/.gitkeep
+
+# Datos procesados: incluir artefactos necesarios para ejecutar la app
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/*.parquet
+!data/processed/*.csv
+
+# Variables de entorno y archivos de sistema
+.env
+.DS_Store

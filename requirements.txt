@@ -1,0 +1,8 @@
+pydataxm>=0.3.14
+pandas>=2.1.0
+numpy>=1.26.0
+pyarrow>=15.0.0
+pygam>=0.9.1
+scikit-learn>=1.4.0
+streamlit>=1.35.0
+pytest>=8.0.0
